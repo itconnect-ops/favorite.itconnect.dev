@@ -1,0 +1,39 @@
+{
+  "tool": "each site's own icon, rendered with Playwright",
+  "date": "2026-12-31",
+  "size": 128,
+  "icons": [
+    {
+      "slug": "agent-office",
+      "title": "AI Agent 업무 대시보드",
+      "url": "https://agent.itconnect.dev/",
+      "sha256": "f47da6737eab",
+      "favicon_url": "https://jwpceskhyltegqbwlvav.supabase.co/storage/v1/object/public/favicons/operating/2026-12-31/agent-office-f47da6737eab.png",
+      "file": "agent-office.png"
+    },
+    {
+      "slug": "workflovis",
+      "title": "Workflovis",
+      "url": "https://workflovis.com/",
+      "sha256": "c409655afcb5",
+      "favicon_url": "https://jwpceskhyltegqbwlvav.supabase.co/storage/v1/object/public/favicons/operating/2026-12-31/workflovis-c409655afcb5.png",
+      "file": "workflovis.png"
+    },
+    {
+      "slug": "geo-dashboard",
+      "title": "GEO 분석 플랫폼",
+      "url": "https://geo.itconnect.dev/",
+      "sha256": "7d314babe812",
+      "favicon_url": "https://jwpceskhyltegqbwlvav.supabase.co/storage/v1/object/public/favicons/operating/2026-12-31/geo-dashboard-7d314babe812.png",
+      "file": "geo-dashboard.png"
+    },
+    {
+      "slug": "prompt-atelier",
+      "title": "Prompt Atelier · 프롬프트 보관함",
+      "url": "https://prompt.itconnect.dev/",
+      "sha256": "da9891d2a353",
+      "favicon_url": "https://jwpceskhyltegqbwlvav.supabase.co/storage/v1/object/public/favicons/operating/2026-12-31/prompt-atelier-da9891d2a353.png",
+      "file": "prompt-atelier.png"
+    }
+  ]
+}

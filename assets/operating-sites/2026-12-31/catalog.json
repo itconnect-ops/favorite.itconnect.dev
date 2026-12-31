@@ -1,0 +1,38 @@
+[
+  {
+    "id": "6cca3da7-b5c3-4a63-b946-036a127bb4e2",
+    "slug": "agent-office",
+    "title": "AI Agent 업무 대시보드",
+    "url": "https://agent.itconnect.dev/",
+    "pngFile": "agent-office.png",
+    "sha256": "f47da6737eab",
+    "favicon_url": "https://jwpceskhyltegqbwlvav.supabase.co/storage/v1/object/public/favicons/operating/2026-12-31/agent-office-f47da6737eab.png"
+  },
+  {
+    "id": "6b4bba3b-db61-4efd-a3b6-69c7c2f292db",
+    "slug": "workflovis",
+    "title": "Workflovis",
+    "url": "https://workflovis.com/",
+    "pngFile": "workflovis.png",
+    "sha256": "c409655afcb5",
+    "favicon_url": "https://jwpceskhyltegqbwlvav.supabase.co/storage/v1/object/public/favicons/operating/2026-12-31/workflovis-c409655afcb5.png"
+  },
+  {
+    "id": "bab6a8a8-6fd5-435e-9666-748e46da68cf",
+    "slug": "geo-dashboard",
+    "title": "GEO 분석 플랫폼",
+    "url": "https://geo.itconnect.dev/",
+    "pngFile": "geo-dashboard.png",
+    "sha256": "7d314babe812",
+    "favicon_url": "https://jwpceskhyltegqbwlvav.supabase.co/storage/v1/object/public/favicons/operating/2026-12-31/geo-dashboard-7d314babe812.png"
+  },
+  {
+    "id": "adefb75a-4227-48bc-92d6-7ff4ebd0a912",
+    "slug": "prompt-atelier",
+    "title": "Prompt Atelier · 프롬프트 보관함",
+    "url": "https://prompt.itconnect.dev/",
+    "pngFile": "prompt-atelier.png",
+    "sha256": "da9891d2a353",
+    "favicon_url": "https://jwpceskhyltegqbwlvav.supabase.co/storage/v1/object/public/favicons/operating/2026-12-31/prompt-atelier-da9891d2a353.png"
+  }
+]
